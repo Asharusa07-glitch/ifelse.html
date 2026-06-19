@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    // MIXED CHALLENGE 1 - STUDENT RESULT & ELIGIBILITY
+
+let obtainedMarks = 72;
+
+let passingMarks = 40;
+
+let attendance = 85;
+
+let requiredAttendance = 75;
+
+// 1. Check if the student has passed.
+if (obtainedMarks >= passingMarks) {console.log("Student is passed")}
+else {console.log("Student is failed")}
+// 2. Check if attendance meets the requirement.
+if (attendance >= requiredAttendance) {console.log("Attendance is OK")}
+else{console.log("Attendance is not OK")}
+// 3. Check if the student can sit in the final exam (must pass AND have required attendance).
+if (attendance >= requiredAttendance && obtainedMarks >= passingMarks) {console.log("Student can sit")}
+else {console.log("Student cannot Sit")}
+// 4. Check if the student qualifies for a scholarship (marks greater than 70 OR attendance greater than 90).
+if (attendance > 90 || obtainedMarks > 70) {console.log("Qualified for scholarship")}
+else {console.log("Not Qualified")}
+// 5. Compare attendance and requiredAttendance using >=.
+if (attendance >= requiredAttendance) {console.log("Attendance is greater than or equal to required attendance")}
+else {console.log("Attendance is less than required attendance")}
+// 6. Check if obtainedMarks is strictly equal to passingMarks.
+if (obtainedMarks === passingMarks) {console.log("Obtained marks are strictly equal to passing marks")}
+else {console.log("Obtained marks are NOT strictly equal to passing marks")}
+
+
+
+
+
+ // MIXED CHALLENGE 2 — ONLINE SHOPPING WEBSITE 
+
+let cartTotal = 5500;
+
+let minimumOrder = 3000;
+
+let walletBalance = 4000;
+
+let premiumMember = true;
+
+// 1. Check if the cart total meets the minimum order requirement.
+if (cartTotal >= minimumOrder) {console.log("Cart total meets the minimum order requirement")}
+else {console.log("Minimum order requirement not met")}
+// 2. Check if the user has enough balance.
+if (walletBalance >= cartTotal) {console.log("User has enough balance to pay")}
+else {console.log("User has Not enough balance to pay")}
+// 3. Check if the order can be placed (minimum order reached AND enough balance)
+if (cartTotal >= minimumOrder && walletBalance >= cartTotal) {console.log("Order can be placed successfully!")}
+else {console.log("Order cannot be placed")}
+// 4. Check if the user gets free delivery (premium member OR cart total greater than 5000).
+if (premiumMember === true || cartTotal > 5000) {console.log("Congratulations! You get free delivery")}
+else {console.log("Delivery charges apply")}
+// 5. Compare walletBalance and cartTotal.
+if (walletBalance > cartTotal) {console.log("Wallet balance is greater than Cart total")}
+else if (walletBalance === cartTotal) {console.log("Wallet balance is exactly equal to the Cart total")}
+else if (walletBalance < cartTotal) {console.log("Wallet balance is less than cart total")}
+// 6. Check if premiumMember is strictly equal to true.
+if (premiumMember === true) {console.log("User is a premium member")}
+else {console.log("User is NOT a premium member")}
+
+
+
+
+
+
+// MIXED CHALLENGE 3 — GAMING PLATFORM 
+
+let playerLevel = 18;
+
+let requiredLevel = 15;
+
+let coins = 1800;
+
+let requiredCoins = 2000;
+
+let premiumPass = true;
+
+// 1. Check if the player's level meets the requirement.
+if (playerLevel >= requiredLevel) {console.log("Player level meets the requirement")}
+else {console.log("Player level is NOT meeting the requirements")}
+// 2. Check if the player has enough coins.
+if (coins >= requiredCoins) {console.log("Player has enough coins")}
+else {console.log("Not enough coins")}
+// 3. Check if the player can unlock a special mission (required level AND required coins).
+if (playerLevel >= requiredLevel && coins >= requiredCoins) {console.log("Special Mission Unlocked!")}
+else {console.log("Cannot unlock special mission. Check level or coins")}
+// 4. Check if the player can access VIP content (premium pass OR level greater than 20).
+if (premiumPass === true || playerLevel > 20) {console.log("Player can access VIP content")}
+else {console.log("Player can NOT access VIP content")}
+// 5. Compare requiredCoins and coins.
+if (requiredCoins > coins) {console.log("Required coins are greater than current coins")}
+else if (requiredCoins === coins) {console.log("Required coins are exactly equals to the current coins")}
+else {console.log("Required coins are less than current coins")}
+// 6. Check if premiumPass is not equal to false.
+if (premiumPass !== false) {console.log("Premium Pass is not equal to false")}
+else {console.log("Premium Pass is equal to false")}
+
+
+
+
+
+// MIXED CHALLENGE 4 — BANK ACCOUNT VERIFICATION 
+
+let accountBalance = 50000;
+
+let withdrawalAmount = 15000;
+
+let pinVerified = true;
+
+let dailyLimit = 20000;
+
+// 1. Check if the withdrawal amount is within the daily limit.
+if (dailyLimit >= withdrawalAmount) {console.log("Withdrawal amount is within the daily limit")}
+else {console.log("Withdrawal exceeds daily limit")}
+// 2. Check if the account has enough balance.
+if (accountBalance >= withdrawalAmount) {console.log("Account has enough balance")}
+else {console.log("NOT enough balance")}
+// 3. Check if the withdrawal should be approved (PIN verified AND sufficient balance).
+if (pinVerified === true && accountBalance >= withdrawalAmount) {console.log("Withdrawal approved!")}
+else {console.log("Withdrawal denied. Check PIN or balance")}
+// 4. Check if the user can make a special withdrawal (balance greater than 100000 OR PIN verified).
+if (accountBalance > 100000 || pinVerified === true)
+{console.log("Special Withdrawal allowed")}
+else {console.log("Special Withdrawal NOT allowed")}
+// 5. Compare withdrawalAmount and dailyLimit.
+if (withdrawalAmount < dailyLimit) {console.log("Withdrawal Amount is less than the daily limit")}
+else if (withdrawalAmount === dailyLimit) {console.log("Withdrawal Amount is exactly equal to the daily limit")}
+else {console.log("Withdrawal Amount is greater than the daily limit")}
+// 6. Check if pinVerified is strictly equal to true.
+if (pinVerified === true) {console.log("PIN is strictly verified")}
+else {console.log("PIN is not strictly verified")}
+
+
+
+
+
+
+// MIXED CHALLENGE 5 — EVENT REGISTRATION SYSTEM 
+
+let age = 19;
+
+let minimumAge = 18;
+
+let registeredParticipants = 480;
+
+let maximumParticipants = 500;
+
+let vipInvite = false;
+
+// 1. Check if the user meets the age requirement.
+if (age >= minimumAge) {console.log("User meets the age requirement")}
+else {console.log("User is underage")}
+// 2. Check if seats are still available.
+if (registeredParticipants < maximumParticipants) {console.log("Seats are still available")}
+else {console.log("Event is housefull!. No seats are available")}
+// 3. Check if the user can register (age requirement met AND seats available).
+if (age >= minimumAge && registeredParticipants < maximumParticipants) {
+    console.log("Registration successful!");
+} else {
+    console.log("Registration failed. Either underage or event is full.");
+}
+
+// 4. Check if the user can enter the VIP area (VIP invite OR age greater than 25).
+if (vipInvite === true || age > 25) {
+    console.log("Access granted to the VIP area.");
+} else {
+    console.log("Access denied to the VIP area.");
+}
+
+// 5. Compare registeredParticipants and maximumParticipants.
+if (registeredParticipants < maximumParticipants) {
+    console.log("Registered participants are less than the maximum limit.");
+} else if (registeredParticipants === maximumParticipants) {
+    console.log("Registered participants have reached the maximum limit exactly.");
+} else {
+    console.log("Registered participants exceed the maximum limit.");
+}
+
+// 6. Check if vipInvite is strictly not equal to true.
+if (vipInvite !== true) {
+    console.log("vipInvite is strictly NOT equal to true.");
+} else {
+    console.log("vipInvite is equal to true.");
+}
+
+
+
+
+
+// MIXED CHALLENGE 6 — JOB APPLICATION PORTAL
+let experience = 3;
+let requiredExperience = 2;
+let degreeCompleted = true;
+let referralAvailable = false;
+
+// 1. Check if the applicant has enough experience.
+if (experience >= requiredExperience) {
+    console.log("Applicant has enough experience.");
+} else {
+    console.log("Applicant does not have enough experience.");
+}
+
+// 2. Check if the degree is completed.
+if (degreeCompleted === true) {
+    console.log("Degree is completed.");
+} else {
+    console.log("Degree is not completed.");
+}
+
+// 3. Check if the applicant is eligible for the interview (required experience AND degree completed).
+if (experience >= requiredExperience && degreeCompleted === true) {
+    console.log("Applicant is eligible for the interview!");
+} else {
+    console.log("Applicant is not eligible for the interview.");
+}
+
+// 4. Check if the applicant gets priority consideration (degree completed OR referral available).
+if (degreeCompleted === true || referralAvailable === true) {
+    console.log("Applicant gets priority consideration.");
+} else {
+    console.log("Regular consideration.");
+}
+
+// 5. Compare experience and requiredExperience.
+if (experience > requiredExperience) {
+    console.log("Experience is greater than required experience.");
+} else if (experience === requiredExperience) {
+    console.log("Experience is exactly equal to required experience.");
+} else {
+    console.log("Experience is less than required experience.");
+}
+
+// 6. Check if referralAvailable is equal to true.
+// Note: question mentions "equal to true", so either == or === works perfectly here.
+if (referralAvailable === true) {
+    console.log("Referral is available.");
+} else {
+    console.log("No referral available.");
+}
+
+
+
+
+
+
+
+
+ // MIXED CHALLENGE 7 — UNIVERSITY ADMISSION
+let testScore = 82;
+let requiredScore = 75;
+let documentsSubmitted = true;
+let sportsQuota = false;
+
+// 1. Check if the test score meets the requirement.
+if (testScore >= requiredScore) {
+    console.log("Test score meets the requirement.");
+} else {
+    console.log("Test score is below the requirement.");
+}
+
+// 2. Check if all documents are submitted.
+if (documentsSubmitted === true) {
+    console.log("All documents are submitted.");
+} else {
+    console.log("Documents are missing.");
+}
+
+// 3. Check if admission can be granted (required score AND documents submitted).
+if (testScore >= requiredScore && documentsSubmitted === true) {
+    console.log("Admission granted!");
+} else {
+    console.log("Admission denied. Check score or documents.");
+}
+
+// 4. Check if the student has an alternative admission path (sports quota OR score greater than 90).
+if (sportsQuota === true || testScore > 90) {
+    console.log("Alternative admission path available.");
+} else {
+    console.log("No alternative admission path available.");
+}
+
+// 5. Compare testScore and requiredScore.
+if (testScore > requiredScore) {
+    console.log("Test score is greater than the required score.");
+} else if (testScore === requiredScore) {
+    console.log("Test score is exactly equal to the required score.");
+} else {
+    console.log("Test score is less than the required score.");
+}
+
+// 6. Check if sportsQuota is strictly equal to false.
+if (sportsQuota === false) {
+    console.log("sportsQuota is strictly equal to false.");
+} else {
+    console.log("sportsQuota is NOT strictly equal to false.");
+}
+
+
+
+    </script>
+</body>
+</html>
